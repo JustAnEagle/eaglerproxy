@@ -30,5 +30,7 @@
   "overrides": {
     "axios": "^1.8.2"
   },
-  "type": "module"
-}
+  "type": "module",
+  "devDependencies": {
+    "typescript": "~5.5.4"
+  }
