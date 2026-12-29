@@ -46,8 +46,8 @@ export const config: Config = {
       originBlacklist: null,
     },
     server: {
-      host: "us-001.apect.net",
-      port: 26014,
+      host: "substrate-today.tun.ply.gg",
+      port: 52181,
     },
     tls: undefined,
   },
