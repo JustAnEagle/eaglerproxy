@@ -46,7 +46,7 @@ export const config: Config = {
       originBlacklist: null,
     },
     server: {
-      host: "147.135.31.18",
+      host: "us-001.apect.net",
       port: 26014,
     },
     tls: undefined,
